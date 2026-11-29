@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --fb-surface: #f4f6f8;
+  --fb-card: #ffffff;
+  --fb-elevated: #ffffff;
+  --fb-accent: #0d9488;
+}
+
+.dark {
+  color-scheme: dark;
+  --fb-surface: #000000;
+  --fb-card: #121417;
+  --fb-elevated: #1c2026;
+  --fb-accent: #14b8a6;
+}
+
+html,
+body {
+  height: 100%;
+  overscroll-behavior-y: contain;
+  -webkit-tap-highlight-color: transparent;
+  font-family:
+    "HarmonyOS Sans SC",
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes toastPop {
+  from {
+    transform: translate(-50%, 16px) scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-toast-pop {
+  animation: toastPop 0.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

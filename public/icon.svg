@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="64" y1="40" x2="448" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="55%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="fridgeBody" x1="156" y1="96" x2="356" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e6fffa" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bgGrad)" />
+  <rect x="148" y="88" width="216" height="336" rx="44" fill="url(#fridgeBody)" />
+  <rect x="148" y="216" width="216" height="8" fill="#0d9488" fill-opacity="0.18" />
+  <rect x="176" y="132" width="12" height="52" rx="6" fill="#0d9488" />
+  <rect x="176" y="252" width="12" height="82" rx="6" fill="#0d9488" />
+  <circle cx="336" cy="376" r="56" fill="#10b981" stroke="#ffffff" stroke-width="10" />
+  <path
+    d="M312 378c16-24 40-34 56-34 0 22-12 48-38 54-12 3-20-6-18-20z"
+    fill="#ffffff"
+  />
+</svg>

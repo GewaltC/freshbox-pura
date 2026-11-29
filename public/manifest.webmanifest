@@ -1,0 +1,41 @@
+{
+  "name": "鲜匣 FreshBox - 冰箱保质期管家",
+  "short_name": "鲜匣",
+  "description": "专为华为 Pura 70 Pro+ 打造的冰箱食材分类、保质期倒计时与临期消耗助手",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "记一笔食材",
+      "short_name": "记食材",
+      "description": "快速录入新放入冰箱的食物与保质期",
+      "url": "/?action=add",
+      "icons": [
+        {
+          "src": "/icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

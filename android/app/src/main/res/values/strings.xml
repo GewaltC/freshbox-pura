@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">鲜匣 FreshBox</string>
+    <string name="title_activity_main">鲜匣 FreshBox</string>
+    <string name="package_name">com.freshbox.pura</string>
+    <string name="custom_url_scheme">com.freshbox.pura</string>
+</resources>
