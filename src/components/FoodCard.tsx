@@ -171,7 +171,7 @@ export function FoodCard({
           transform: offsetX !== 0 ? `translateX(${offsetX}px)` : undefined,
           transition: dragging ? 'none' : 'transform 200ms cubic-bezier(0.22, 1, 0.36, 1)',
         }}
-        className="group relative overflow-hidden rounded-2xl border border-slate-200/75 bg-white shadow-xs dark:border-white/8 dark:bg-[#121417]"
+        className="group relative overflow-hidden rounded-2xl border border-[#ebe2d5] bg-[#fffdf9] shadow-[0_2px_10px_-4px_rgba(74,56,36,0.08)] dark:border-white/8 dark:bg-[#121417]"
       >
         <div className="flex items-start gap-3 p-3.5">
           {/* Photo thumbnail or Category emoji */}
@@ -200,7 +200,7 @@ export function FoodCard({
           >
             <div className="flex items-start justify-between gap-2">
               <div className="flex min-w-0 items-center gap-1.5">
-                <h3 className="truncate text-[15px] font-semibold text-slate-900 dark:text-zinc-100">
+                <h3 className="truncate text-[15px] font-semibold text-[#2d251d] dark:text-zinc-100">
                   {item.name}
                 </h3>
                 {item.opened && (
@@ -216,7 +216,7 @@ export function FoodCard({
               </span>
             </div>
 
-            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 dark:text-zinc-400">
+            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-[#7d7061] dark:text-zinc-400">
               <span>
                 {zone.emoji} {zone.shortLabel}
               </span>
@@ -227,7 +227,7 @@ export function FoodCard({
             </div>
 
             {item.note && (
-              <p className="mt-1 truncate text-[11px] text-slate-400 dark:text-zinc-500">
+              <p className="mt-1 truncate text-[11px] text-[#9b8d7e] dark:text-zinc-500">
                 备注：{item.note}
               </p>
             )}
@@ -235,24 +235,24 @@ export function FoodCard({
         </div>
 
         {/* Bottom quick action bar */}
-        <div className="flex items-center justify-between border-t border-slate-100 px-3.5 py-2 dark:border-white/5">
+        <div className="flex items-center justify-between border-t border-[#f1e9dc] px-3.5 py-2 dark:border-white/5">
           <div className="flex items-center gap-1.5">
             <button
               type="button"
               onClick={() => onAdjustQty(item.id, -1)}
               aria-label="减少数量"
-              className="flex h-7 w-7 items-center justify-center rounded-lg bg-slate-100 text-slate-600 transition hover:bg-slate-200 active:scale-90 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700"
+              className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f3ede2] text-[#615446] transition hover:bg-[#e9e0d1] active:scale-90 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700"
             >
               <Minus className="h-3.5 w-3.5" />
             </button>
-            <span className="min-w-12 text-center text-xs font-semibold text-slate-700 dark:text-zinc-200">
+            <span className="min-w-12 text-center text-xs font-semibold text-[#453a2f] dark:text-zinc-200">
               {item.quantity} {item.unit}
             </span>
             <button
               type="button"
               onClick={() => onAdjustQty(item.id, 1)}
               aria-label="增加数量"
-              className="flex h-7 w-7 items-center justify-center rounded-lg bg-slate-100 text-slate-600 transition hover:bg-slate-200 active:scale-90 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700"
+              className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f3ede2] text-[#615446] transition hover:bg-[#e9e0d1] active:scale-90 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700"
             >
               <Plus className="h-3.5 w-3.5" />
             </button>
@@ -271,7 +271,7 @@ export function FoodCard({
               type="button"
               onClick={() => onDiscard(item.id)}
               aria-label="丢弃"
-              className="flex h-7 w-7 items-center justify-center rounded-xl bg-slate-100 text-slate-400 transition hover:bg-rose-500/15 hover:text-rose-500 active:scale-95 dark:bg-zinc-800/80 dark:text-zinc-500 dark:hover:text-rose-400"
+              className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#f3ede2] text-[#9b8d7e] transition hover:bg-rose-500/15 hover:text-rose-500 active:scale-95 dark:bg-zinc-800/80 dark:text-zinc-500 dark:hover:text-rose-400"
             >
               <Trash2 className="h-3.5 w-3.5" />
             </button>
@@ -279,7 +279,7 @@ export function FoodCard({
         </div>
 
         {/* Freshness hairline progress */}
-        <div className="h-[3px] w-full bg-slate-100 dark:bg-zinc-900">
+        <div className="h-[3px] w-full bg-[#f1e9dc] dark:bg-zinc-900">
           <div
             className={`h-full transition-all duration-300 ${barColor}`}
             style={{ width: `${progress}%` }}

@@ -49,6 +49,15 @@ function lanUrlBannerPlugin(): Plugin {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), lanUrlBannerPlugin()],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          three: ['three'],
+        },
+      },
+    },
+  },
   server: {
     host: true,
     port: 5173,
